@@ -1,0 +1,20 @@
+# Deep Learning and NLP
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+accelerate>=0.20.0
+
+# Data Manipulation and Utilities
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+python-dotenv>=1.0.0
+
+# API and Web Serving
+fastapi>=0.95.0
+uvicorn>=0.22.0
+pydantic>=2.0.0
+
+# Web Interface
+streamlit>=1.22.0
+requests>=2.30.0

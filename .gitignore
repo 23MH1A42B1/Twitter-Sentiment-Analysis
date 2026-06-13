@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+
+# Data and Models
+data/
+model_output/
+tmp_trainer_results/
+
+# Results (can be generated locally)
+results/*.csv
+results/metrics.json
+results/run_summary.json
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
